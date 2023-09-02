@@ -24,4 +24,4 @@ Pull locally to find the new branch  <br/>
 
 Change to the new branch with <br/> 
 
-       git checkout <new-branch-name  
+       git checkout <new-branch-name>  
